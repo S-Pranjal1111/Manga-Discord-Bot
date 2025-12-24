@@ -3,7 +3,7 @@ import discord
 from discord.ext import tasks
 import json
 
-TOKEN = "afno api haan muji"
+TOKEN = "afno token haan muji"
 TARGET_CHAPTER = 1170
 MANGA_TITLE = "One Piece"
 
