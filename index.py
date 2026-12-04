@@ -2,8 +2,9 @@ import mangakatana
 import discord
 from discord.ext import tasks
 import json
+import os
 
-TOKEN = "afno token haan muji"
+TOKEN = os.getenv("DISCORD_TOKEN")
 TARGET_CHAPTER = 1170
 MANGA_TITLE = "One Piece"
 
@@ -43,7 +44,7 @@ async def main():
         if guild:
             channel = guild.get_channel(int(channel_id))
             if channel and channel.permissions_for(guild.me).send_messages:
-                await channel.send(f"1170 is out")
+                await channel.send(f"{MANGA_TITLE} chapter {TARGET_CHAPTER} is out!")
 
 
 @tasks.loop(minutes=10)
